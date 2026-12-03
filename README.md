@@ -29,7 +29,7 @@ Wiring layout of the respective modules on the Arduino UNO (Made by Gemini AI)
 
 # Files in Repository
 - "Videos-of-running-code": Folder that has videos of use 
-- "timer_python code.py":- Python code that asks the user for timer duration
+- "timer_python code.py": Python code that asks the user for timer duration
 - "Arduino_Timer_Code.ino": Arduino C++ Code that manipulates the LCD display, passive buzzer, and LED through timer duration
 
 
