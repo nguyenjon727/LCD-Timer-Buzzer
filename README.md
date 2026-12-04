@@ -31,6 +31,7 @@ Wiring layout of the respective modules on the Arduino UNO (Made by Gemini AI)
 - "Videos-of-running-code": Folder that has videos of use 
 - "timer_python code.py": Python code that asks the user for timer duration
 - "Arduino_Timer_Code.ino": Arduino C++ Code that manipulates the LCD display, passive buzzer, and LED through timer duration
+- "Arduino_Timer_Integrated_Code.ino": Integrated Arduino code that is used in the AI Auto Study System project and allows the user to manipulate the hardware through GUI and the AI Model.
 
 
 # These references provide the circuit layout and test code to verify hardware functions
@@ -40,4 +41,5 @@ References:
 
 # Purpose
 This project is used as an extension to an AI Auto Study System project that shows a timer of the study time on the LCD screen and 
-lights up the LED and buzzer whenever the AI model detects the user is distracted.
+lights up the LED and buzzer whenever the AI model detects the user is distracted. The file "Arduino_Timer_Integrated_Code.ino" is
+the code that was integrated into the AI Auto Study System and allows the user to manipulate the hardware through the GUI and AI Model.
